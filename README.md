@@ -1,10 +1,12 @@
 # How Does Adversarial Influence Scale in Multi-Agent Systems?
 
+[![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.30028)
+
 [Addison J. Wu](https://addisonwu05.github.io/)\*, [Jasin Cekinmez](https://jasincekinmez.github.io/)\*, [Michel Liao](https://www.michelliao.com/)\*, [Karthik Narasimhan](https://www.cs.princeton.edu/~karthikn/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php)
 
 \*Equal contribution
 
-[Paper (arXiv)](https://arxiv.org/abs/2609.30028)
+<img src="assets/logos/princeton.png" alt="Princeton University" height="44">
 
 We study multi-agent LLM deliberation when some agents are secretly instructed to steer the group toward an incorrect answer. Across groups of 2 to 21 agents, honest-agent defection rises approximately linearly with the proportion of deceivers. Increasing the total group size is therefore not, by itself, a reliable defense. We also test private deceiver coordination and heterogeneous honest/deceiver model pairings.
 
